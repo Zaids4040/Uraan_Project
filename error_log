@@ -1,0 +1,4 @@
+[27-Sep-2025 15:48:46 UTC] PHP Warning:  rmdir(output/energy/co2): Directory not empty in /home/ostores/public_html/hackathon/deletefolder.php on line 9
+[27-Sep-2025 15:53:56 UTC] PHP Warning:  rmdir(output/energy/co2): Directory not empty in /home/ostores/public_html/hackathon/deletefolder.php on line 9
+[27-Sep-2025 15:54:15 UTC] PHP Warning:  rmdir(output/energy/co2): Directory not empty in /home/ostores/public_html/hackathon/deletefolder.php on line 9
+[27-Sep-2025 15:54:54 UTC] PHP Warning:  rmdir(output/energy/co2): Directory not empty in /home/ostores/public_html/hackathon/deletefolder.php on line 9
